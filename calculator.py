@@ -21,6 +21,7 @@ product_result = num1 * num2
 quotient_result = num1 / num2
 
 # Display the results
+# Using f-strings for formatted output
 print(f"Results of your two numbers:")
 print(f"Sum: {sum_result}")
 print(f"Difference: {difference_result}")
